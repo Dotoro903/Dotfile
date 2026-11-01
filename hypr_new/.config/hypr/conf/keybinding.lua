@@ -214,3 +214,14 @@ hl.bind(mainMod .. " + m",
 -- Firefox
 hl.bind(mainMod .. " + SHIFT + m",
     hl.dsp.exec_cmd("playerctl play-pause --player=firefox,mpv,%any play-pause"))
+
+-- Dev & Tests
+hl.bind(mainMod .. " + t",
+    hl.dsp.exec_cmd("qs ipc call controller displayTime"))
+hl.bind(mainMod .. " + w",
+    hl.dsp.exec_cmd("qs ipc call controller displayWorkspace"))
+hl.bind(mainMod .. " + CTRL + m",
+    hl.dsp.exec_cmd("qs ipc call controller displayMusic"))
+
+hl.bind(mainMod .. " + d",
+    hl.dsp.exec_cmd("qs ipc call controller dev"))
