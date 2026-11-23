@@ -18,6 +18,8 @@ hl.config({
         touchpad = {
             natural_scroll = false,
         },
+        repeat_rate = 30,
+        repeat_delay = 500
     },
 
     cursor = {
