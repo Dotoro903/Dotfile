@@ -48,8 +48,8 @@
 
 (deflayer sym
   grv  _    _    _    _    _    _    _    _    _    _    _    _    _
-  S-1  S-2  S-3  S-4  S-5  S-6  S-7  S-8  [ ] _ _ _
-  _    _    S-=  [ ' S-9 S-0 = ] - \ _
-  S-grv _ _ S-- S-' S-[ S-] S-grv S-5 = \ S-grv
+  S-1  S-2  S-3  S-4  S-5  S-6  S-7  S-8  [    ]    _    _    _
+  _    _    S-=  [    '    S-9  S-0  =    ]    -    \    grv
+  _    _    _    S--  S-'  S-[  S-]  S-grv S-5 =    S-\  S-grv
   _    _    _              _              _    _
 )
