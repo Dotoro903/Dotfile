@@ -86,7 +86,7 @@ return {
 		vim.lsp.config["qmlls"] = {
 			cmd = { "qmlls6" },
 			filetypes = { "qml" },
-			-- root_markers = { "*.qmlproject", ".git" },
+            root_markers = { ".qmlls.ini", "shell.qml", ".git" },
 			capabilities = capabilities,
 			on_attach = function(client, bufnr)
 				client.server_capabilities.semanticTokensProvider = nil
